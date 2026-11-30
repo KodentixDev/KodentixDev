@@ -1,61 +1,62 @@
+
 <div align="center">
 
 <img src="assets/kodentix-logo.jpg" alt="Kodentix logo" width="140" />
 
-# Salam 👋, biz Kodentix-ik
+# Merhaba 👋, biz Kodentix'iz
 
-### Web dünyasına bir addım
+### Mobil ve Web dünyasına bir adım
 
-**Müasir veb saytlar, mobil tətbiqlər və süni intellekt dəstəkli həllər hazırlayan yazılım şirkəti**
+**Modern web siteleri, mobil uygulamalar ve yapay zekâ destekli çözümler geliştiren yazılım şirketi**
 
 <sub>A software company building modern websites, mobile apps and AI-powered solutions.</sub>
 
 <br />
 
 <a href="https://kodentix.com/"><img src="https://img.shields.io/badge/kodentix.com-1B5FA6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kodentix.com" /></a>
-<a href="mailto:info@kodentix.com"><img src="https://img.shields.io/badge/info@kodentix.com-1AA88A?style=for-the-badge&logo=maildotru&logoColor=white" alt="info@kodentix.com" /></a>
+<a href="mailto:kodentix@gmail.com"><img src="https://img.shields.io/badge/kodentix@gmail.com-1AA88A?style=for-the-badge&logo=maildotru&logoColor=white" alt="kodentix@gmail.com" /></a>
 <a href="https://www.instagram.com/kodentix_website"><img src="https://img.shields.io/badge/kodentix__website-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: kodentix_website" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=KodentixDev&label=Profile%20views&color=1B5FA6&style=flat" alt="Profile views" />
 
 </div>
 
-## 🏢 Haqqımızda
+## 🏢 Hakkımızda
 
-- 🎯 **Missiyamız** — müştərilərimizin rəqəmsal dünyada güclü varlıq qurmasına kömək etmək, innovativ texnologiyalarla onların biznesini irəli aparmaq.
-- 🔭 **Vizyonumuz** — Azərbaycan və region bazarında ən etibarlı IT şirkəti olmaq, dünya standartlarında xidmət keyfiyyəti ilə tanınmaq.
-- 💎 **Dəyərlərimiz** — şəffaflıq, keyfiyyət, müştəri məmnuniyyəti və daimi inkişaf.
+- 🎯 **Misyonumuz** — müşterilerimizin dijital dünyada güçlü bir varlık oluşturmasına yardımcı olmak, yenilikçi teknolojilerle işletmelerini ileriye taşımak.
+- 🔭 **Vizyonumuz** — Azerbaycan ve bölge pazarında en güvenilir bilişim şirketi olmak, dünya standartlarında hizmet kalitesiyle tanınmak.
+- 💎 **Değerlerimiz** — şeffaflık, kalite, müşteri memnuniyeti ve sürekli gelişim.
 
-## 🛠️ Nə edirik?
+## 🛠️ Neler Yapıyoruz?
 
-| | Xidmət | Təsvir |
+| | Hizmet | Açıklama |
 |:-:|:--|:--|
-| 🌐 | **Veb saytlar** | Biznesə uyğun, peşəkar və mobil uyumlu veb saytlar |
-| 📱 | **Mobil tətbiqlər** | Android və iOS üçün Flutter ilə tətbiqlər |
-| 🤖 | **Süni intellekt dəstəkli həllər** | AI inteqrasiyalı məhsullar və xidmətlər |
+| 🌐 | **Web siteleri** | İşletmelere özel, profesyonel ve mobil uyumlu web siteleri |
+| 📱 | **Mobil uygulamalar** | Android ve iOS için Flutter ile geliştirilen uygulamalar |
+| 🤖 | **Yapay zekâ destekli çözümler** | Yapay zekâ entegreli ürünler ve hizmetler |
 
-## ⚙️ Necə işləyirik?
+## ⚙️ Nasıl Çalışıyoruz?
 
 | 01 | 02 | 03 | 04 |
 |:-:|:-:|:-:|:-:|
-| **Görüş & Analiz** | **Dizayn & Prototip** | **İnkişaf & Test** | **Buraxılış & Dəstək** |
-| Tələbləri dinləyir, layihəni analiz edirik | UI/UX dizayn hazırlayır, sizinlə razılaşdırırıq | Proqramlaşdırma aparır, keyfiyyəti yoxlayırıq | Layihəni canlıya alır, dəstək göstəririk |
+| **Görüşme & Analiz** | **Tasarım & Prototip** | **Geliştirme & Test** | **Yayın & Destek** |
+| Gereksinimleri dinliyor, projeyi analiz ediyoruz | UI/UX tasarımını hazırlıyor, onayınıza sunuyoruz | Yazılımı geliştiriyor, kalite kontrollerini gerçekleştiriyoruz | Projeyi yayına alıyor, teknik destek sağlıyoruz |
 
-## ✨ Niyə Kodentix?
+## ✨ Neden Kodentix?
 
-- ⚡ **Sürətli çatdırılma** — layihə razılaşdırılmış müddətdə təhvil verilir
-- 🎨 **Fərdi yanaşma** — şablonla deyil, ehtiyaca uyğun özəl həll
-- 🛟 **Texniki dəstək** — layihə bitdikdən sonra 3 aylıq pulsuz texniki dəstək
-- 🔍 **Şəffaf proses** — layihənin hər mərhələsini real vaxtda izləmək imkanı
-- 👥 **Təcrübəli komanda** — 20+ mütəxəssisdən ibarət komanda
+- ⚡ **Hızlı teslimat** — proje, kararlaştırılan süre içerisinde teslim edilir
+- 🎨 **Kişiye özel yaklaşım** — hazır şablonlar yerine ihtiyaçlara uygun özel çözümler
+- 🛟 **Teknik destek** — proje tamamlandıktan sonra 3 aylık ücretsiz teknik destek
+- 🔍 **Şeffaf süreç** — projenin her aşamasını gerçek zamanlı olarak takip etme imkânı
+- 👥 **Deneyimli ekip** — 20'den fazla uzmandan oluşan ekip
 
-## 🧰 Dillər və Alətlər
+## 🧰 Diller ve Araçlar
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,laravel,php,django,python,postgres,docker&perline=9" alt="Mobil və backend texnologiyaları" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,laravel,php,django,python,postgres,docker&perline=9" alt="Mobil ve backend teknolojileri" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vite,tailwind,bootstrap,html,css,sass,jquery,git,github&perline=13" alt="Veb texnologiyaları" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vite,tailwind,bootstrap,html,css,sass,jquery,git,github&perline=13" alt="Web teknolojileri" />
 </p>
 
 **Mobil**
@@ -74,7 +75,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**Veb**
+**Web**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -88,27 +89,27 @@
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
-**Alətlər**
+**Araçlar**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 📊 GitHub Statistikası
+## 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Kodentix GitHub statistikası" height="200" />
-  <img src="assets/top-langs.svg" alt="Repolar əsas dilə görə" height="200" />
+  <img src="assets/stats.svg" alt="Kodentix GitHub istatistikleri" height="200" />
+  <img src="assets/top-langs.svg" alt="Depoların programlama dillerine göre dağılımı" height="200" />
 </p>
 
-## 📬 Əlaqə
+## 📬 İletişim
 
-Yeni bir layihəniz var? Pulsuz konsultasiya üçün bizimlə əlaqə saxlayın.
+Yeni bir projeniz mi var? Ücretsiz danışmanlık için bizimle iletişime geçin.
 
-- 🌐 Sayt: [kodentix.com](https://kodentix.com/)
-- ✉️ E-poçt: [info@kodentix.com](mailto:info@kodentix.com)
+- 🌐 Web sitesi: [kodentix.com](https://kodentix.com/)
+- ✉️ E-posta: [kodentix@gmail.com](mailto:kodentix@gmail.com)
 - 📸 Instagram: [@kodentix_website](https://www.instagram.com/kodentix_website)
-- 🗣️ Dillər: Azərbaycan · Türkçe · Русский · English
+- 🗣️ Diller: Azerbaycanca · Türkçe · Русский · English
 
 <div align="center">
-<sub>© Kodentix — Web dünyasına bir addım</sub>
+<sub>© Kodentix — Web dünyasına bir adım</sub>
 </div>
