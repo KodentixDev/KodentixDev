@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/kodentix-logo.jpg" alt="Kodentix logo" width="140" />
+<img src="assets/logo.png" alt="Kodentix logo" width="140" />
 
 # Merhaba 👋, biz Kodentix'iz
 
