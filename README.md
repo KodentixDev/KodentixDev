@@ -1,15 +1,12 @@
-
 <div align="center">
 
-<img src="assets/logo.png" alt="Kodentix logo" width="140" />
+<img src="https://wsrv.nl/?url=raw.githubusercontent.com/KodentixDev/KodentixDev/main/assets/logo.png&w=280&h=280&fit=cover&mask=circle&output=png" alt="Kodentix logo" width="140" />
 
-# Merhaba 👋, biz Kodentix'iz
+# Hello 👋, we are Kodentix
 
-### Mobil ve Web dünyasına bir adım
+### A step into the mobile and web world
 
-**Modern web siteleri, mobil uygulamalar ve yapay zekâ destekli çözümler geliştiren yazılım şirketi**
-
-<sub>A software company building modern websites, mobile apps and AI-powered solutions.</sub>
+**A software company building modern websites, mobile apps and AI-powered solutions**
 
 <br />
 
@@ -21,45 +18,45 @@
 
 </div>
 
-## 🏢 Hakkımızda
+## 🏢 About Us
 
-- 🎯 **Misyonumuz** — müşterilerimizin dijital dünyada güçlü bir varlık oluşturmasına yardımcı olmak, yenilikçi teknolojilerle işletmelerini ileriye taşımak.
-- 🔭 **Vizyonumuz** — Azerbaycan ve bölge pazarında en güvenilir bilişim şirketi olmak, dünya standartlarında hizmet kalitesiyle tanınmak.
-- 💎 **Değerlerimiz** — şeffaflık, kalite, müşteri memnuniyeti ve sürekli gelişim.
+- 🎯 **Our mission** — to help our clients build a strong presence in the digital world and move their businesses forward with innovative technologies.
+- 🔭 **Our vision** — to become the most trusted IT company in Azerbaijan and the region, known for world-class service quality.
+- 💎 **Our values** — transparency, quality, customer satisfaction and continuous improvement.
 
-## 🛠️ Neler Yapıyoruz?
+## 🛠️ What We Do
 
-| | Hizmet | Açıklama |
+| | Service | Description |
 |:-:|:--|:--|
-| 🌐 | **Web siteleri** | İşletmelere özel, profesyonel ve mobil uyumlu web siteleri |
-| 📱 | **Mobil uygulamalar** | Android ve iOS için Flutter ile geliştirilen uygulamalar |
-| 🤖 | **Yapay zekâ destekli çözümler** | Yapay zekâ entegreli ürünler ve hizmetler |
+| 🌐 | **Websites** | Professional, mobile-friendly websites tailored to each business |
+| 📱 | **Mobile apps** | Android and iOS apps built with Flutter |
+| 🤖 | **AI-powered solutions** | Products and services with built-in artificial intelligence |
 
-## ⚙️ Nasıl Çalışıyoruz?
+## ⚙️ How We Work
 
 | 01 | 02 | 03 | 04 |
 |:-:|:-:|:-:|:-:|
-| **Görüşme & Analiz** | **Tasarım & Prototip** | **Geliştirme & Test** | **Yayın & Destek** |
-| Gereksinimleri dinliyor, projeyi analiz ediyoruz | UI/UX tasarımını hazırlıyor, onayınıza sunuyoruz | Yazılımı geliştiriyor, kalite kontrollerini gerçekleştiriyoruz | Projeyi yayına alıyor, teknik destek sağlıyoruz |
+| **Discovery & Analysis** | **Design & Prototype** | **Development & Testing** | **Launch & Support** |
+| We listen to your requirements and analyse the project | We prepare the UI/UX design and present it for your approval | We build the software and run quality checks | We launch the project and provide technical support |
 
-## ✨ Neden Kodentix?
+## ✨ Why Kodentix?
 
-- ⚡ **Hızlı teslimat** — proje, kararlaştırılan süre içerisinde teslim edilir
-- 🎨 **Kişiye özel yaklaşım** — hazır şablonlar yerine ihtiyaçlara uygun özel çözümler
-- 🛟 **Teknik destek** — proje tamamlandıktan sonra 3 aylık ücretsiz teknik destek
-- 🔍 **Şeffaf süreç** — projenin her aşamasını gerçek zamanlı olarak takip etme imkânı
-- 👥 **Deneyimli ekip** — 20'den fazla uzmandan oluşan ekip
+- ⚡ **Fast delivery** — projects are delivered within the agreed timeframe
+- 🎨 **Tailored approach** — custom solutions built around your needs instead of ready-made templates
+- 🛟 **Technical support** — 3 months of free technical support after the project is completed
+- 🔍 **Transparent process** — follow every stage of your project in real time
+- 👥 **Experienced team** — a team of more than 20 specialists
 
-## 🧰 Diller ve Araçlar
+## 🧰 Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,laravel,php,django,python,postgres,docker&perline=9" alt="Mobil ve backend teknolojileri" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,laravel,php,django,python,postgres,docker&perline=9" alt="Mobile and backend technologies" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vite,tailwind,bootstrap,html,css,sass,jquery,git,github&perline=13" alt="Web teknolojileri" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vite,tailwind,bootstrap,html,css,sass,jquery,git,github&perline=13" alt="Web technologies" />
 </p>
 
-**Mobil**
+**Mobile**
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -89,27 +86,27 @@
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
-**Araçlar**
+**Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 📊 GitHub İstatistikleri
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Kodentix GitHub istatistikleri" height="200" />
-  <img src="assets/top-langs.svg" alt="Depoların programlama dillerine göre dağılımı" height="200" />
+  <img src="assets/stats.svg" alt="Kodentix GitHub stats" height="200" />
+  <img src="assets/top-langs.svg" alt="Repositories by programming language" height="200" />
 </p>
 
-## 📬 İletişim
+## 📬 Contact
 
-Yeni bir projeniz mi var? Ücretsiz danışmanlık için bizimle iletişime geçin.
+Have a new project? Get in touch with us for a free consultation.
 
-- 🌐 Web sitesi: [kodentix.com](https://kodentix.com/)
-- ✉️ E-posta: [kodentix@gmail.com](mailto:kodentix@gmail.com)
+- 🌐 Website: [kodentix.com](https://kodentix.com/)
+- ✉️ Email: [kodentix@gmail.com](mailto:kodentix@gmail.com)
 - 📸 Instagram: [@kodentix_website](https://www.instagram.com/kodentix_website)
-- 🗣️ Diller: Azerbaycanca · Türkçe · Русский · English
+- 🗣️ Languages: Azerbaijani · Turkish · Russian · English
 
 <div align="center">
-<sub>© Kodentix — Web dünyasına bir adım</sub>
+<sub>© Kodentix — A step into the web world</sub>
 </div>
